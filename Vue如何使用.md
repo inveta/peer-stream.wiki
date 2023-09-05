@@ -1,8 +1,10 @@
 # 引入peer-stream
 * 使用script标签引入
+
 在index.html中引入本地peer-stream文件
 
-![1693877932870](https://github.com/inveta/peer-stream/assets/66298328/8c438393-930b-4f9e-ac94-18d5f985739f)
+![1693879237228](https://github.com/inveta/peer-stream/assets/66298328/2dc4f6e6-5bc9-4524-b711-12fa30f1e390)
+
 
 * 使用npm引入
 
@@ -10,7 +12,8 @@
 
 在main.js中引入peer-stream
 
-![1693878203722](https://github.com/inveta/peer-stream/assets/66298328/53bc44ee-5bcd-42b2-8607-10f3c5e87a65)
+![1693879167790](https://github.com/inveta/peer-stream/assets/66298328/39f744e7-516e-442d-b55f-59b5c43dca8f)
+
 
 # 在组件中使用peer-stream
 
