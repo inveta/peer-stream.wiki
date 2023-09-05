@@ -12,5 +12,9 @@
 
 ![1693878203722](https://github.com/inveta/peer-stream/assets/66298328/53bc44ee-5bcd-42b2-8607-10f3c5e87a65)
 
+# 在组件中使用peer-stream
+
+![1693879021879](https://github.com/inveta/peer-stream/assets/66298328/49a3ec19-123e-42f0-ba75-c14f05b17427)
+
 
 
