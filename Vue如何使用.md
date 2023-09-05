@@ -17,7 +17,38 @@
 
 # 在组件中使用peer-stream
 
-![1693879021879](https://github.com/inveta/peer-stream/assets/66298328/49a3ec19-123e-42f0-ba75-c14f05b17427)
+* 创建元素作为容器
+
+![1693897372365](https://github.com/inveta/peer-stream/assets/66298328/466b3b2f-3c9d-4b17-aadb-085e09217046)
+
+* 加载peer-stream
+
+![1693897440170](https://github.com/inveta/peer-stream/assets/66298328/1bb606a4-86e7-42b4-8ecc-def89e26e7ca)
+
+* 监听事件
+
+事件种类：
+- "playing":    场景开始渲染时，在该事件之后才能安全发送ps.emitMessage()。
+- "suspend":    三维停止渲染时。
+- "resize": video元素被拉伸时。
+- "pointerlockchange":  沉浸式鼠标切换时。
+- "playerqueue":    返回用户排队情况，seq表示当前排队序号。
+- "playerdisconnected": signal不在线的回调事件。
+
+![1693897733683](https://github.com/inveta/peer-stream/assets/66298328/fa2d911b-1754-43c1-a7f8-ef1ed9c24708)
+
+* 接收消息
+
+![1693897806225](https://github.com/inveta/peer-stream/assets/66298328/0a46bdc6-4c1f-4c91-932c-959407ae5186)
+
+* 发送消息
+
+![1693897916875](https://github.com/inveta/peer-stream/assets/66298328/6b8ffb8a-641e-409e-8ede-5ee42ce6c185)
+
+全部代码
+
+![1693898347097](https://github.com/inveta/peer-stream/assets/66298328/440da42c-0c98-4d03-8844-18c5214d606c)
+
 
 
 
