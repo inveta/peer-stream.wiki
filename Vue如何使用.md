@@ -23,7 +23,7 @@
 
 * 加载peer-stream
 
-![1693897440170](https://github.com/inveta/peer-stream/assets/66298328/1bb606a4-86e7-42b4-8ecc-def89e26e7ca)
+![1693988958081](https://github.com/inveta/peer-stream/assets/66298328/bdefcb23-2fb5-41a0-9ef1-e0046a34a817)
 
 * 监听事件
 
